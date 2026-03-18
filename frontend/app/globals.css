@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import "react-datepicker/dist/react-datepicker.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #24324a;
+  --font-manrope: "Manrope", sans-serif;
+  --font-space-grotesk: "Space Grotesk", sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-manrope);
+  --font-mono: var(--font-space-grotesk);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-manrope);
+}
+
+.react-datepicker {
+  border: 1px solid #d9dde5;
+  border-radius: 0.9rem;
+  font-family: var(--font-manrope);
+}
+
+.react-datepicker__header {
+  background-color: #f1f3f9;
+  border-bottom: 1px solid #d9dde5;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background-color: #111cad;
+  color: #ffffff;
+}

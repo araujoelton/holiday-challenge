@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HolidayChallenge.Api.Tests/HolidayChallenge.Api.Tests.csproj" />
+  <Project Path="HolidayChallenge.Api/HolidayChallenge.Api.csproj" />
+</Solution>
